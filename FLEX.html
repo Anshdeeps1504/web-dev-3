@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 10px;
+      font-family: Arial, sans-serif;
+    }
+
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .header  { height: 80px; background-color: lightblue; }
+    .footer  { height: 80px; background-color: lightpink; }
+
+    .middle {
+      display: flex;
+      gap: 10px;
+    }
+
+    .sidebar {
+      width: 25%;
+      background-color: orangered;
+    }
+
+    .content-area {
+      width: 75%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .content {
+      flex: 1;
+      min-height: 100px;
+    }
+
+    .content1 { background-color: lightgreen; }
+    .content2 { background-color: lightyellow; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="box header">Header</div>
+
+    <div class="middle">
+      <div class="box sidebar">Sidebar</div>
+
+      <div class="content-area">
+        <div class="box content content1">Content 1</div>
+        <div class="box content content2">Content 2</div>
+      </div>
+    </div>
+
+    <div class="box footer">Footer</div>
+  </div>
+</body>
+</html>
